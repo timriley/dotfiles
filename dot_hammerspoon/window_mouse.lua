@@ -155,7 +155,7 @@ end
 -- Start the drag for real (focus window, create snap values)
 function window_mouse:_really_start_drag()
   -- Focus the window being dragged
-  drag_state.win:focus()
+  window_utils.focusWindow(drag_state.win)
 
   -- Create snap values for screen edges
   if drag_state.do_snap then
